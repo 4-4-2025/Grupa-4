@@ -1,0 +1,16 @@
+from tkinter import *
+from PIL import ImageTk, Image
+master = Tk()
+master.title("Autotrolej_je_los")
+#Label(master, text='First Name').grid(row=0)
+#Label(master, text='Last Name').grid(row=1)
+#e1 = Entry(master)
+#e2 = Entry(master)
+#e1.grid(row=0, column=1)
+#e2.grid(row=1, column=1)
+master.tV = StringVar()
+master.tV.set('Srednja')
+OptionMenu(master, master.tV, 'jen', 'dva', 'tri')
+img = ImageTk.PhotoImage(Image.open('mali.jpg'))
+panel = tk.Label(master, image = img)
+panel.pack(side = "bottom", fill = "both", expand = "yes")
